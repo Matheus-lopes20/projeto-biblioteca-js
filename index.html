@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Dev Codes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>⚡ JS Codes</h2>
+        <button onclick="mostrar('contador')">Contador</button>
+        <button onclick="mostrar('cor')">Trocar Cor</button>
+        <button onclick="mostrar('hora')">Hora</button>
+        <button onclick="mostrar('relogio')">Relógio</button>
+    </aside>
+
+    <main class="content">
+
+        <h1>🚀 Biblioteca JavaScript</h1>
+
+        <div class="card" id="contador">
+            <h2>Contador</h2>
+
+            <pre><code id="code1">
+            let count = 0;
+            function incrementar(){
+            count++;
+            }
+            </code></pre>
+
+            <button onclick="copiar('code1')">📋 Copiar</button>
+            <button onclick="executarContador()">▶ Executar</button>
+
+            <p id="resultado1"></p>
+        </div>
+
+        <div class="card" id="cor">
+            <h2>Trocar Cor</h2>
+
+            <pre><code id="code2">{
+                function trocarCor()
+                document.body.style.background = "blue";
+            }
+            </code></pre>
+
+            <button onclick="copiar('code2')">📋 Copiar</button>
+            <button onclick="trocarCor()">▶ Executar</button>
+        </div>
+
+        <div class="card" id="hora">
+            <h2>Mostrar Hora</h2>
+
+            <pre><code id="code3">
+            function mostrarHora(){
+            return new Date().toLocaleTimeString();
+            }
+            </code></pre>
+
+            <button onclick="copiar('code3')">📋 Copiar</button>
+            <button onclick="mostrarHora()">▶ Executar</button>
+
+            <p id="resultadoHora"></p>
+        </div>
+
+        <div class="card" id="relogio">
+            <h2>Relógio</h2>
+            <p id="relogio"></p>
+                <pre><code id="code4">
+                function relogio() {
+                    setInterval(() => {
+                        const agora = new Date();
+                        document.getElementById("relogio").innerText =
+                            agora.toLocaleTimeString();
+                    }, 1000);
+                }
+            </code></pre>
+            <button onclick="copiar('code4')">📋 Copiar</button>
+            <button onclick="relogio()">▶ Executar</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
